@@ -16,4 +16,29 @@ iddfile = "/usr/local/EnergyPlus-8-0-0/Energy+.idd"
 IDF.setiddname(iddfile) # only do this once
 idf = IDF("my_energyplus_file.idf")
 ```
+Now to get all the non-empty objects from the idf
+
+```
+all_objects_list = [obj[1] for obj in idf.idfobjects.iteritems() if len(obj[1]) > 0]
+all_objects_list;
+```
+This list will be nested. For example, if there are more than 1 walls in the idf, all of these will lie in a list nested in the BuildingSurfaceDetailed dictionary. 
+To kick this chick from the nest and make it fly
+
+```
+all_objects = [x for lst in all_objects_list for x in lst]
+```
+
+Finally, lets grab all the names in this list of object. Not all objects have name attribute, hence the try and except.
+
+```
+list_of_names = []
+for obj in all_objects:
+    try: 
+        n = getattr(obj, 'Name')
+        list_of_names.append(n)
+    except:
+        pass
+```
+
 
