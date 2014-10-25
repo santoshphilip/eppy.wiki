@@ -6,4 +6,4 @@ The [eppy documentation] (http://pythonhosted.org/eppy/index.html ) describes in
 
 This wiki is intended to be a home for examples, Frequently Asked Questions and user generated content. 
 * [Examples] (https://github.com/santoshphilip/eppy/wiki/Examples)
-* FAQ
+* [FAQ] (https://github.com/santoshphilip/eppy/wiki/Frequently-Asked-Questions)
