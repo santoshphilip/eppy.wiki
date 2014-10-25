@@ -1,5 +1,6 @@
-Welcome to the eppy wiki!
+# eppy 
 
+## Welcome to the eppy wiki!
 eppy is a python library for interacting with [EnergyPlus](https://github.com/NREL/EnergyPlus). 
 The [eppy documentation] (http://pythonhosted.org/eppy/index.html ) describes installation, getting started and many other useful aspects of eppy. 
 
