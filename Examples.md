@@ -49,7 +49,8 @@ for obj in all_objects:
         pass
 ```
 
-## Read tables to a Pandas data-frame (from issue #36: https://github.com/santoshphilip/eppy/issues/36)
+## Read tables to a Pandas data-frame
+(from issue #36: https://github.com/santoshphilip/eppy/issues/36)
 
 ```
 for file in files:
