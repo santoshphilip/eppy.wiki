@@ -52,6 +52,12 @@ for obj in all_objects:
 ## Read tables to a Pandas data-frame
 (from issue #36: https://github.com/santoshphilip/eppy/issues/36)
 
+This code will require the following imports:
+```
+from eppy import readhtml
+import pandas as pd
+```
+This code snippet is from @amaliahicks
 ```
 for file in files:
     filehandle = open(filename,'r').read()
