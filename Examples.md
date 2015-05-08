@@ -57,12 +57,10 @@ for file in files:
     filehandle = open(filename,'r').read()
     htables=readhtml.titletable(filehandle)
     alltitles = [htable[0] for htable in htables]
-    ltables = readhtml.lines_table(filehandle) # reads the tables with
-their titles
+    ltables = readhtml.lines_table(filehandle) # reads the tables with their titles
 
     for ltable in ltables:
-        if "End Uses" in '\n.join(ltable[0]) and "End Uses By Subcategory"
-not in '\n'.join(ltable[0]):
+        if "End Uses" in '\n'.join(ltable[0]) and "End Uses By Subcategory" not in '\n'.join(ltable[0]):
             atable=ltable[-1]
             df=pf.DataFrame(atable)
 ```
