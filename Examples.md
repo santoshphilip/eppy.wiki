@@ -13,6 +13,14 @@ To work with the IDF class, the user must specify which version of EnergyPlus is
 
 ```
 iddfile = "/usr/local/EnergyPlus-8-0-0/Energy+.idd" # absolute path to Energy+.idd
+
+# Alternatively you can use a try/except clause: https://wiki.python.org/moin/HandlingExceptions
+# This will save some headaches if you're using an IPython Notebook:http://ipython.org/notebook.html
+# try:
+#     IDF.setiddname('/Applications/EnergyPlus-8-1-0/Energy+.idd')
+# except modeleditor.IDDAlreadySetError as e:
+#     pass
+
 IDF.setiddname(iddfile)                             # only do this once
 idf = IDF("my_energyplus_file.idf")
 ```
@@ -41,4 +49,4 @@ for obj in all_objects:
         pass
 ```
 
-
+## Read tables
