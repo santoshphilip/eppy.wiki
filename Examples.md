@@ -13,6 +13,8 @@ To work with the IDF class, the user must specify which version of EnergyPlus is
 
 ```
 iddfile = "/usr/local/EnergyPlus-8-0-0/Energy+.idd" # absolute path to Energy+.idd
+IDF.setiddname(iddfile)                             # only do this once
+idf = IDF("my_energyplus_file.idf")
 
 # Alternatively you can use a try/except clause: https://wiki.python.org/moin/HandlingExceptions
 # This will save some headaches if you're using an IPython Notebook:http://ipython.org/notebook.html
@@ -21,8 +23,6 @@ iddfile = "/usr/local/EnergyPlus-8-0-0/Energy+.idd" # absolute path to Energy+.i
 # except modeleditor.IDDAlreadySetError as e:
 #     pass
 
-IDF.setiddname(iddfile)                             # only do this once
-idf = IDF("my_energyplus_file.idf")
 ```
 Now to get all the non-empty objects from the idf
 
