@@ -18,10 +18,10 @@ idf = IDF("my_energyplus_file.idf")
 
 # Alternatively you can use a try/except clause: https://wiki.python.org/moin/HandlingExceptions
 # This will save some headaches if you're using an IPython Notebook:http://ipython.org/notebook.html
-# try:
-#     IDF.setiddname('/Applications/EnergyPlus-8-1-0/Energy+.idd')
-# except modeleditor.IDDAlreadySetError as e:
-#     pass
+try:
+    IDF.setiddname('/Applications/EnergyPlus-8-1-0/Energy+.idd')
+except modeleditor.IDDAlreadySetError as e:
+    pass
 
 ```
 Now to get all the non-empty objects from the idf
