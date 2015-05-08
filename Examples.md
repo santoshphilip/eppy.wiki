@@ -55,7 +55,7 @@ for obj in all_objects:
 This code will require the following imports:
 ```
 from eppy import readhtml
-import pandas as pd
+import pandas as pf
 ```
 This code snippet is from @amaliahicks
 ```
