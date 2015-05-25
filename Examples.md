@@ -70,3 +70,5 @@ for file in files:
             atable=ltable[-1]
             df=pf.DataFrame(atable)
 ```
+Also see: https://github.com/eayoungs/EPlusTemplates/blob/public/Scripting/readhtml.ipynb
+```
